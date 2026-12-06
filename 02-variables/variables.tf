@@ -1,12 +1,12 @@
 variable "instance_type" {
   type = string
-  default = "t3.micro"
+ #default = "t3.micro"
   description = "Ec2 Instance type we are using for this project"
 }
 
 variable "ami_id" {
   type = string
-  default = "ami-0055977a6e828a4f4"
+  #default = "ami-0055977a6e828a4f4"
   description = "AMI ID for this instance"
 }
 
